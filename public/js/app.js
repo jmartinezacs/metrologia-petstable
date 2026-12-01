@@ -7,6 +7,7 @@ import {
   BASE, EN_PORTAL, K_REMEMBER, K_THEME,
   registrarServiceWorker,
 } from './core.js';
+import { invitarAvisos } from './core.js';
 import equipos from './modules/equipos.js';
 import patrones from './modules/patrones.js';
 import verificar from './modules/verificar.js';
@@ -189,6 +190,8 @@ function pintarUsuario() {
 }
 
 function startApp() {
+  // Invitación a activar las notificaciones (solo fuera del portal)
+  setTimeout(() => invitarAvisos().catch(() => {}), 2500);
   hideSplash();
   $('#login').classList.add('hidden');
   $('#app').classList.remove('hidden');
