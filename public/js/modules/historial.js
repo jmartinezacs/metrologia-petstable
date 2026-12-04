@@ -8,8 +8,7 @@ import {
   sb, state, esc, icon, toast, openModal, confirmDialog, must, DataTable, paged, sanitizeSearch, debounce,
   fmtDate, fmtDateTime, fmtVal, fmtSigned, dictamenPill, getTipos, getDepartamentos, CLASES, CRITERIOS,
   toCSV, descargar, todayISO, addDays, makeChart, PALETTE, cssVar, errMsg, refreshIcons,
-  U, convertirMasa, ACCIONES, segPill, avatarHTML, fotoDe, dictamenConAjuste, pill,
-} from '../core.js';
+  U, convertirMasa, ACCIONES, segPill, avatarHTML, fotoDe, dictamenConAjuste, pill, ICONO_SHEETS } from '../core.js';
 
 let root, table, perfiles = {};
 // Persona que registró la verificación (foto, nombre y correo)
@@ -69,7 +68,7 @@ export default {
       <section class="page-intro">
         <div><span class="eyebrow">Registros</span><h1>Historial de verificaciones</h1>
           <p>Consulta, filtra y exporta las verificaciones. Los «no cumple» requieren una acción correctiva y su cierre.</p></div>
-        <div class="page-actions"><button class="btn green" data-h="csv">${icon('file-spreadsheet')} Exportar a Excel (CSV)</button></div>
+        <div class="page-actions"><button class="btn btn-sheets" data-h="csv">${ICONO_SHEETS} Exportar a Excel</button></div>
       </section>
       <div class="card">
         <div class="toolbar">

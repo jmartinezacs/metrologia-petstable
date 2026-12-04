@@ -5,8 +5,7 @@
 import {
   sb, state, esc, icon, refreshIcons, toast, openModal, checkForm, formValues, nullIfEmpty, must, pill, fmtDate,
   calPill, RESULTADO_CAL, tipoIcono, subirCertificado, abrirCertificado, todayISO, addDays, emptyState, errorState,
-  fetchAll, toCSV, descargar, errMsg, kpiHTML, animarCifras, emoji, ilusTipo,
-} from '../core.js';
+  fetchAll, toCSV, descargar, errMsg, kpiHTML, animarCifras, emoji, ilusTipo, ICONO_SHEETS } from '../core.js';
 import { cargarEquipos } from './equipos.js';
 
 let root, tab = 'vigencia', equipos = [], animado = false;
@@ -20,7 +19,7 @@ export default {
         <div><span class="eyebrow">Aseguramiento metrológico</span><h1>Calibraciones</h1>
           <p>Vigencia de la calibración externa de cada equipo y sus certificados.</p></div>
         <div class="page-actions">
-          <button class="btn green" data-c="csv">${icon('file-spreadsheet')} Exportar a Excel (CSV)</button>
+          <button class="btn btn-sheets" data-c="csv">${ICONO_SHEETS} Exportar a Excel</button>
           ${state.isAdmin ? `<button class="btn navy" data-c="nueva">${icon('plus')} Registrar calibración</button>` : ''}
         </div>
       </section>

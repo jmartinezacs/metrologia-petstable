@@ -76,7 +76,7 @@ const TEMAS = [
     ['¿Qué significan los estados de calibración?',
       '- **Vigente:** el certificado está en vigor.\n- **Por vencer:** vence en los próximos 30 días; conviene programar el servicio.\n- **Vencida:** el equipo requiere calibración externa.\n- **Sin registro:** no hay certificado capturado.'],
     ['¿Puedo exportar la información?',
-      'Sí. En **Historial** y en **Calibraciones** usa **Exportar a Excel (CSV)** para descargar los registros con los filtros que tengas aplicados.'],
+      'Sí. En **Historial** y en **Calibraciones** usa **Exportar a Excel** para descargar los registros con los filtros que tengas aplicados.'],
   ] },
   { id: 'avisos', ilus: 'n_avisos', ico: 'bell-ring', titulo: 'Avisos y notificaciones', preguntas: [
     ['¿Qué avisos envía la aplicación?',
@@ -99,7 +99,7 @@ const TEMAS = [
 ];
 
 // ---------------- Instalación ----------------
-const C = { navy: '#0B1E2D', navy2: '#1D4260', orange: '#7E22CE', orangeSoft: '#E9D5FF', turq: '#0FA3A6', bg: '#F4F7FA', line: '#D5DEE6', muted: '#8A99A8', txt: '#1F2D3A', white: '#FFFFFF' };
+const C = { navy: '#0B1E2D', navy2: '#1D4260', orange: '#F58020', orangeSoft: '#FFE7D1', turq: '#0FA3A6', bg: '#F4F7FA', line: '#D5DEE6', muted: '#8A99A8', txt: '#1F2D3A', white: '#FFFFFF' };
 const URL_APP = 'metrologia-petstable.vercel.app';
 const appIcon = () => document.querySelector('img.app-icon')?.src || '';
 
