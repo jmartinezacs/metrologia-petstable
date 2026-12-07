@@ -283,7 +283,7 @@ export function bindCounters(root) {
 export const ICONOS_3D = new Set([ // Paquete de imágenes realistas (v1, 45 imágenes)
   'activo', 'ajustado', 'anulada', 'atrasada', 'bascula_analitica', 'bascula_mesa', 'bascula_plataforma', 
   'buffer', 'cal_por_vencer', 'cal_vencida', 'cal_vigente', 'calendario', 'camara', 'celular', 'cumple', 
-  'equipo_generico', 'etiqueta_danada', 'festivos', 'gafete', 'huella', 'inactivo', 'libro', 'llave', 
+  'equipo_generico', 'etiqueta_danada', 'festivos', 'gafete', 'huella', 'inactivo', 'k_area', 'libro', 'llave', 
   'micropipeta', 'monitor', 'n_alerta', 'n_avisos', 'n_ayuda', 'n_bitacora', 'n_calibraciones', 'n_equipos', 
   'n_panel', 'n_patrones', 'n_perfil', 'n_usuarios', 'n_verificar', 'no_cumple', 'patron_ref', 'personas', 
   'por_verificar', 'potenciometro', 'reloj', 'sin_uso', 'tableta', 'termometro',

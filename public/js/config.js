@@ -7,5 +7,5 @@
 window.CALBAS_CONFIG = {
   SUPABASE_URL: "https://domumnsezocubigfqwry.supabase.co",
   SUPABASE_ANON_KEY: "sb_publishable_CDb37asQiekme1SuDnIANw_csZ5ZNRh",
-  APP_VERSION: "9.3.7"
+  APP_VERSION: "9.4.0"
 };

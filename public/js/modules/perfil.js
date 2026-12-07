@@ -44,7 +44,7 @@ function pintar() {
       </section>
       <div class="pf-info">
         <section class="pf-bloque"><h3 class="pf-sec">${icon('briefcase')} Información laboral</h3>
-          <div class="pf-tiles t2">${fila('gafete', 'Puesto', p.puesto_calbas || 'Sin puesto registrado')}${fila('n_equipos', 'Departamento', p.departamento_calbas || 'Sin departamento')}</div></section>
+          <div class="pf-tiles t2">${fila('gafete', 'Puesto', p.puesto_calbas || 'Sin puesto registrado')}${fila('k_area', 'Departamento', p.departamento_calbas || 'Sin departamento')}</div></section>
         <section class="pf-bloque"><h3 class="pf-sec">${icon('shield-check')} Acceso</h3>
           <div class="pf-tiles t2">${fila('llave', 'Permisos', admin ? 'Gestión completa de equipos, calibraciones y usuarios' : 'Verificar y consultar los equipos de su departamento')}${fila('reloj', 'Último acceso', fmtDateTime(u?.last_sign_in_at))}</div></section>
         <section class="pf-bloque" id="avisos-card"><h3 class="pf-sec">${icon('bell')} Avisos en este dispositivo</h3>

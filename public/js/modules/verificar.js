@@ -135,7 +135,7 @@ const leTocaVerificar = (e) => !e.proxima_verificacion_calbas || e.proxima_verif
 function sinUsoHTML(e) {
   if (!leTocaVerificar(e)) return '';
   const hoyMarcado = e.ultimo_sin_uso_calbas === todayISO();
-  return `<div class="sin-uso ${hoyMarcado ? 'ok' : ''}">${emoji(hoyMarcado ? 'cumple' : 'sin_uso', 'sin-uso-ilus')}
+  return `<div class="sin-uso ${hoyMarcado ? 'ok' : ''}">${emoji(hoyMarcado ? 'calendario' : 'sin_uso', 'sin-uso-ilus')}
     <span>${hoyMarcado ? '<b>Hoy está registrado como día sin uso.</b> Si se llega a usar, verifícalo normalmente.' : '<b>¿Hoy no se usó este equipo?</b> Regístralo en lugar de la verificación; no contará como atraso.'}</span>
     ${hoyMarcado ? '' : `<button type="button" class="btn outline sm" data-sin-uso>${icon('calendar-off')} No se usó</button>`}</div>`;
 }
