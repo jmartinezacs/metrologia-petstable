@@ -64,7 +64,7 @@ async function load(filtroEstado = '') {
     kp.innerHTML = kpi('green', 'cal_vigente', 'Vigentes', cuenta('vigente'), 'Más de 30 días de vigencia', 'vigente')
       + kpi('orange', 'cal_por_vencer', 'Por vencer', cuenta('por_vencer'), 'En los próximos 30 días', 'por_vencer')
       + kpi(cuenta('vencida') ? 'red' : 'violet', 'cal_vencida', 'Vencidas', cuenta('vencida'), 'Requieren calibración', 'vencida')
-      + kpi('blue', 'n_calibraciones', 'Sin registro', cuenta('sin_registro'), 'Sin certificado capturado', 'sin_registro');
+      + kpi('blue', 'cal_sin_registro', 'Sin registro', cuenta('sin_registro'), 'Sin certificado capturado', 'sin_registro');
     kp.querySelectorAll('[data-go]').forEach((x) => x.classList.toggle('sel', x.dataset.go === filtroEstado));
     // Las cifras cuentan solo al montar la vista, no en cada filtro
     if (!animado) { animado = true; animarCifras(kp); } else kp.classList.add('quieto');
