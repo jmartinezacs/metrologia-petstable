@@ -121,7 +121,7 @@ function pintarTipos() {
         <span class="tk-meta"><b>${n}</b> ${n === 1 ? 'equipo' : 'equipos'}</span>
         ${alerta ? `<span class="tk-state bad" title="Calibración vencida o último dictamen no cumple">${icon('triangle-alert')} ${alerta} con alerta</span>` : `<span class="tk-state ok">${icon('circle-check')} Al día</span>`}</span>
       <span class="tk-check">${icon('check')}</span></button>`;
-  strip.innerHTML = chip('', 'n_equipos', '', activos.length, 'Todos los equipos', alertasTot)
+  strip.innerHTML = chip('', 'n_instrumentos', '', activos.length, 'Todos los equipos', alertasTot)
     + Object.entries(grupos).map(([k, g]) => chip(k, g.ico, `t-${k.toLowerCase()}`, g.n, k === 'BASCULA' ? 'Básculas' : g.nombre, g.alerta)).join('');
   refreshIcons();
 }

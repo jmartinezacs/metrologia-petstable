@@ -73,7 +73,7 @@ async function load() {
     destroyCharts();
     body.innerHTML = `
       <div class="grid grid-4 kx-grid" id="d-kpis">
-        ${kpiHTML({ tono: 'blue', ilus: 'n_equipos', label: 'Equipos activos', valor: fmtNum(activos.length), desc: `${nTipos} ${nTipos === 1 ? 'tipo' : 'tipos'} de instrumento`, go: '#/equipos' })}
+        ${kpiHTML({ tono: 'blue', ilus: 'n_instrumentos', label: 'Equipos activos', valor: fmtNum(activos.length), desc: `${nTipos} ${nTipos === 1 ? 'tipo' : 'tipos'} de instrumento`, go: '#/equipos' })}
         ${kpiHTML({ tono: 'orange', ilus: 'n_verificar', label: 'Verificaciones mensuales', valor: fmtNum(verMes.length), desc: conformes === null ? 'Sin registros este mes' : `${conformes} % conformes este mes`, go: '#/historial', barra: conformes })}
         ${kpiHTML({ tono: 'green', ilus: 'cal_vigente', label: 'Calibraciones vigentes', valor: fmtNum(calVig.length), desc: calPorVencer ? `${calPorVencer} por vencer en 30 días` : `De ${activos.length} equipos activos`, go: '#/calibraciones?estado=vigente' })}
         ${kpiHTML({ tono: calVenc ? 'red' : 'violet', ilus: 'cal_vencida', label: 'Calibraciones vencidas', valor: fmtNum(calVenc), desc: calVenc ? 'Requieren calibración externa' : 'Ninguna vencida', go: '#/calibraciones?estado=vencida' })}

@@ -23,7 +23,7 @@ const ROUTES = {
   panel:         { mod: dashboard,     icon: 'layout-dashboard', ilus: 'n_panel', label: 'Panel',                 roles: ['admin', 'usuario'], mobile: true },
   verificar:     { mod: verificar,     icon: 'clipboard-check',  ilus: 'n_verificar', label: 'Registrar verificación', short: 'Verificar', roles: ['admin', 'usuario'], mobile: true },
   historial:     { mod: historial,     icon: 'history',          ilus: 'reloj', label: 'Historial',             roles: ['admin', 'usuario'], mobile: true },
-  equipos:       { mod: equipos,       icon: 'gauge',            ilus: 'n_equipos', label: 'Equipos',               roles: ['admin', 'usuario'], mobile: true },
+  equipos:       { mod: equipos,       icon: 'gauge',            ilus: 'n_instrumentos', label: 'Equipos',               roles: ['admin', 'usuario'], mobile: true },
   calibraciones: { mod: calibraciones, icon: 'badge-check',      ilus: 'n_calibraciones', label: 'Calibraciones',         roles: ['admin', 'usuario'], mobile: true },
   patrones:      { mod: patrones,      icon: 'weight',           ilus: 'n_patrones', label: 'Patrones',              roles: ['admin', 'usuario'] },
   usuarios:      { mod: usuarios,      icon: 'users',            ilus: 'n_usuarios', label: 'Usuarios',              roles: ['admin', 'usuario'] },

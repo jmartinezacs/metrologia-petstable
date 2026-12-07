@@ -56,7 +56,7 @@ const TEMAS = [
     ['¿Qué es la alerta de tendencia?',
       'Aparece cuando una báscula acumula **3 o más «no cumple» en sus últimas 5 verificaciones**. Indica que el problema es recurrente y conviene programar una revisión o calibración externa.'],
   ] },
-  { id: 'equipos', ilus: 'n_equipos', ico: 'gauge', titulo: 'Equipos, patrones y etiquetas', preguntas: [
+  { id: 'equipos', ilus: 'n_instrumentos', ico: 'gauge', titulo: 'Equipos, patrones y etiquetas', preguntas: [
     ['¿Cómo consulto la información de un equipo?',
       'En **Equipos** toca el ícono de ficha. Verás sus datos generales, parámetros metrológicos, próxima verificación, vigencia de la calibración, sus últimas verificaciones y los certificados. Puedes filtrar por tipo, departamento o estado y buscar por código, marca o serie.'],
     ['¿Qué tipos de báscula hay?',
