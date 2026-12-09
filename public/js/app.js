@@ -8,6 +8,7 @@ import {
   registrarServiceWorker,
 } from './core.js';
 import { invitarAvisos } from './core.js';
+import { montarAccesos } from './core.js';
 import equipos from './modules/equipos.js';
 import patrones from './modules/patrones.js';
 import verificar from './modules/verificar.js';
@@ -189,6 +190,15 @@ function pintarUsuario() {
   $('#top-role').textContent = state.isAdmin ? 'Administrador' : 'Usuario';
 }
 
+// Menú de accesos del botón «+» (marca.css §31, montarAccesos de core.js): primero el registro nuevo, luego las vistas principales
+function accesosApp() {
+  const crear = [{ l: 'Registrar verificación', ico: 'clipboard-check', accion: 'fab-verificar' }];
+  const fuera = ['panel', 'perfil', 'ayuda', 'usuarios', 'bitacora', 'importar', 'verificar'];
+  const vistas = Object.entries(ROUTES).filter(([k, r]) => allowed(k) && !r.oculto && !fuera.includes(k))
+    .map(([k, r]) => ({ l: r.label, ico: r.icon, go: `#/${k}` }));
+  return [...crear.filter(Boolean), ...vistas].slice(0, 6);
+}
+
 function startApp() {
   // Invitación a activar las notificaciones (solo fuera del portal)
   setTimeout(() => invitarAvisos().catch(() => {}), 2500);
@@ -197,6 +207,7 @@ function startApp() {
   $('#app').classList.remove('hidden');
   pintarUsuario();
   buildNav();
+  montarAccesos(accesosApp());
   updateThemeButton();
   if (!booted) {
     booted = true;
